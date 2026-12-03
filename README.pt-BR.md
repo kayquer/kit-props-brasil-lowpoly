@@ -1,6 +1,6 @@
 # Kit Props Brasil Low Poly: props 3D low poly gratuitos (CC0) de cenário brasileiro
 
-**🇧🇷 Português** · 🇬🇧 [Read in English](README.md)
+🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
 
 ![Todos os props do Kit Props Brasil Low Poly lado a lado: natureza, fauna, rua, rural, rio, tecnologia sustentável e sinais de poluição](previews/capa.jpg)
 

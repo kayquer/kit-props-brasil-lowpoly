@@ -1,6 +1,6 @@
 # Low Poly Brazil Props Kit: free CC0 low poly 3D props from Brazilian scenery
 
-🇬🇧 English · **🇧🇷 [Leia em português](README.pt-BR.md)**
+🇬🇧 English · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 [Español](README.es.md)
 
 ![Every prop of the Low Poly Brazil Props Kit side by side: nature, wildlife, street, countryside, river, sustainable technology and pollution signs](previews/capa.jpg)
 
