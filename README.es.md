@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/low-poly-brazil-props-kit)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/low-poly-brazil-props-kit)** (donación opcional)
 
 **Low Poly Brazil Props Kit** (Kit Props Brasil Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **100 props 3D low poly en glTF/GLB** que traen el paisaje brasileño a los juegos: flores silvestres, termiteros, cactus mandacaru, victoria regia, carpinchos, garzas, el perro callejero caramelo, la cabina telefónica "orelhão", puestos de feria, fardos de heno, muelles de madera, barriles de lluvia, farolas solares y señales de contaminación. Casi todos tienen 150 triángulos o menos.
 
