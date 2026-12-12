@@ -97,6 +97,8 @@ PALETA = {
     'verde_sapo': '#62b83a',
     'pvc': '#e9e9e4',           # cano de PVC
     'banana': '#7fc241',        # folha de bananeira
+    # Lote 3
+    'jabuticaba': '#3b2342',    # fruta da jabuticabeira (roxo quase preto)
 }
 
 _materiais = {}
@@ -524,6 +526,22 @@ def triangulos():
     return total
 
 
+def _gerador_neutro(saida):
+    """Troca asset.generator do .glb por um nome neutro do kit (sem nome de ferramenta) e refaz o cabeçalho."""
+    import struct
+    with open(saida, 'rb') as f:
+        b = f.read()
+    jlen = struct.unpack_from('<I', b, 12)[0]
+    doc = json.loads(b[20:20 + jlen])
+    doc['asset']['generator'] = 'Kit Props Brasil Low Poly'
+    js = json.dumps(doc, separators=(',', ':'), ensure_ascii=False).encode('utf-8')
+    js += b' ' * (-len(js) % 4)
+    resto = b[20 + jlen:]
+    total = 12 + 8 + len(js) + len(resto)
+    with open(saida, 'wb') as f:
+        f.write(struct.pack('<III', 0x46546C67, 2, total) + struct.pack('<II', len(js), 0x4E4F534A) + js + resto)
+
+
 def exportar(saida):
     _aplicar_e_juntar()
     tris = triangulos()
@@ -542,6 +560,7 @@ def exportar(saida):
         export_animations=False,
         export_extras=False,
     )
+    _gerador_neutro(saida)
     kb = os.path.getsize(saida) / 1024
     print('MODELO ' + json.dumps({'arquivo': os.path.basename(saida), 'tris': tris, 'kb': round(kb, 1)}))
     return tris

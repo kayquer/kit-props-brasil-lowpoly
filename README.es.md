@@ -4,15 +4,15 @@
 
 **[Descarga gratuita](https://kkyqr.itch.io/low-poly-brazil-props-kit)** (donación opcional)
 
-**Low Poly Brazil Props Kit** (Kit Props Brasil Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **100 props 3D low poly en glTF/GLB** que traen el paisaje brasileño a los juegos: flores silvestres, termiteros, cactus mandacaru, victoria regia, carpinchos, garzas, el perro callejero caramelo, la cabina telefónica "orelhão", puestos de feria, fardos de heno, muelles de madera, barriles de lluvia, farolas solares y señales de contaminación. Casi todos tienen 150 triángulos o menos.
+**Low Poly Brazil Props Kit** (Kit Props Brasil Low Poly) es un paquete gratuito y de dominio público (CC0 1.0) con **121 props 3D low poly en glTF/GLB** que traen el paisaje brasileño a los juegos: flores silvestres, termiteros, cactus mandacaru, victoria regia, carpinchos, garzas, el perro callejero caramelo, el delfín rosado, la cabina telefónica "orelhão", puestos de feria, una jangada, fardos de heno, muelles de madera, barriles de lluvia, farolas solares y señales de contaminación. Casi todos tienen 150 triángulos o menos.
 
 ## Qué incluye
 
-- **Naturaleza (16)** y **fauna (13):** bambú, bananero, bromelia, cocotero, cactus; guacamayo, tucán, carpincho, tatú, oso hormiguero, tortuga, vaca.
-- **Calle y barrio (20):** banco de plaza, puesto de feria, bebedero, hidrante, cono, cabina telefónica, poste de hormigón, tendedero.
-- **Rural (12)** y **río (6):** cerca, colmena, espantapájaros, molino de viento, pozo; canoa, red de pesca, muelle.
-- **Tecnología sostenible (7)** y **señales de contaminación (19):** barril de lluvia, pluviómetro, farola solar; basura, plástico flotante, espuma en el río, tubería de aguas residuales.
-- **Detallados (4)** y **árboles nativos (3):** cisterna del semiárido, compostera, parada de autobús; araucaria, buriti, ipê amarillo.
+- **Naturaleza (17)** y **fauna (15):** bambú, bananero, bromelia, cocotero, cactus, helecho; guacamayo, tucán, carpincho, tatú, oso hormiguero, tortuga, vaca, tití león dorado, delfín rosado del Amazonas.
+- **Calle y barrio (22):** banco de plaza, puesto de feria, bebedero, hidrante, cono, cabina telefónica, poste de hormigón, tendedero, silla de hilo, carrito de feria.
+- **Rural (15)** y **río (9):** cerca, colmena, espantapájaros, molino de viento, pozo, guardaganado, mortero de madera, fogón de leña; canoa, red de pesca, muelle, jangada, barco con motor de cola larga, caño de bambú en un manantial.
+- **Tecnología sostenible (10)** y **señales de contaminación (19):** barril de lluvia, pluviómetro, farola solar, panel solar, aerogenerador pequeño, antena parabólica; basura, plástico flotante, espuma en el río, tubería de aguas residuales.
+- **Detallados (8)** y **árboles nativos (6):** cisterna del semiárido, compostera, parada de autobús, carreta de madera, bicicleta de carga, carrito de jugo de caña, sombrilla de playa; araucaria, buriti, ipê amarillo, anacardo (cajueiro), jabuticaba, embaúba.
 
 ## Datos técnicos
 

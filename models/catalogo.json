@@ -13,6 +13,20 @@
   "kb": 37.9,
   "descricao": "Buriti (palmeira das veredas): estipe alto e liso num chão encharcado, coroa de folhas caindo em volta e cachos de cocos marrons."
  },
+ "arvores/cajueiro": {
+  "categoria": "arvores",
+  "id": "cajueiro",
+  "tris": 516,
+  "kb": 35.2,
+  "descricao": "Cajueiro (árvore do litoral do Nordeste): tronco curto e torto, galhos abertos rente ao chão, copa larga e baixa de tufos verde-escuros e cajus vermelhos e amarelos pendurados com a castanha embaixo."
+ },
+ "arvores/embauba": {
+  "categoria": "arvores",
+  "id": "embauba",
+  "tris": 692,
+  "kb": 40.8,
+  "descricao": "Embaúba (árvore pioneira da Mata Atlântica): tronco fino e claro com anéis, galhos em candelabro e, nas pontas, guarda-chuvas de folhas recortadas caídas, verdes por cima e prateadas por baixo."
+ },
  "arvores/ipe_amarelo": {
   "categoria": "arvores",
   "id": "ipe_amarelo",
@@ -20,11 +34,39 @@
   "kb": 27.7,
   "descricao": "Ipê-amarelo (árvore nativa): tronco torto em três trechos com dois galhos, copa aberta de vários tufos amarelos facetados e flores caídas no chão em volta."
  },
+ "arvores/jabuticabeira": {
+  "categoria": "arvores",
+  "id": "jabuticabeira",
+  "tris": 1136,
+  "kb": 83.3,
+  "descricao": "Jabuticabeira carregada: vários troncos lisos saindo do pé, copa redonda e fechada e as jabuticabas roxo-escuras grudadas direto nos troncos."
+ },
+ "detalhados/bicicleta_cargueira": {
+  "categoria": "detalhados",
+  "id": "bicicleta_cargueira",
+  "tris": 676,
+  "kb": 43.3,
+  "descricao": "Bicicleta cargueira de entregas: quadro azul, roda da frente pequena sob o bagageiro grande com um caixote de laranjas, descanso duplo abaixado para ficar em pé."
+ },
+ "detalhados/carrinho_caldo_cana": {
+  "categoria": "detalhados",
+  "id": "carrinho_caldo_cana",
+  "tris": 800,
+  "kb": 49.6,
+  "descricao": "Carrinho de caldo de cana: carroceria verde sobre duas rodas, moenda de rolos com o volante vermelho e a manivela do lado, feixe de canas encostado, jarra e copos de caldo e um montinho de bagaço no chão."
+ },
+ "detalhados/carroca": {
+  "categoria": "detalhados",
+  "id": "carroca",
+  "tris": 684,
+  "kb": 42.4,
+  "descricao": "Carroça de madeira parada, sem o animal: caixa de tábuas sobre duas rodas grandes de raios, varais apoiados no chão na frente e a carga de sacos e uma melancia."
+ },
  "detalhados/cisterna": {
   "categoria": "detalhados",
   "id": "cisterna",
   "tris": 600,
-  "kb": 35.6,
+  "kb": 35.5,
   "descricao": "Cisterna de placas (semiárido): tanque branco de concreto com faixa azul, tampa cônica, cano trazendo a água da calha do telhado, bomba manual e balde na frente."
  },
  "detalhados/composteira": {
@@ -33,6 +75,13 @@
   "tris": 1332,
   "kb": 83.2,
   "descricao": "Composteira de dois módulos de ripas de madeira: um com composto pronto, outro com restos de folhas e cascas, e uma pá encostada na frente."
+ },
+ "detalhados/guarda_sol_praia": {
+  "categoria": "detalhados",
+  "id": "guarda_sol_praia",
+  "tris": 390,
+  "kb": 29.3,
+  "descricao": "Canto de praia: guarda-sol de gomos amarelos e azuis fincado na areia, duas cadeiras de praia baixas, caixa de isopor com um coco em cima e uma canga estendida."
  },
  "detalhados/lixeira_seletiva": {
   "categoria": "detalhados",
@@ -55,11 +104,18 @@
   "kb": 10.6,
   "descricao": "Arara-vermelha pousada num galho seco baixo: corpo vermelho, asas azuis e a cauda comprida caindo para trás."
  },
+ "fauna/boto_cor_de_rosa": {
+  "categoria": "fauna",
+  "id": "boto_cor_de_rosa",
+  "tris": 148,
+  "kb": 10.5,
+  "descricao": "Boto-cor-de-rosa subindo para respirar no rio: dorso rosado em arco fora da água, cabeça e bico comprido mergulhando na frente, nadadeiras e espuma branca nas duas pontas."
+ },
  "fauna/cachorro_caramelo": {
   "categoria": "fauna",
   "id": "cachorro_caramelo",
   "tris": 108,
-  "kb": 8.3,
+  "kb": 8.2,
   "descricao": "Cachorro caramelo: vira-lata deitado tomando sol, de orelhas caídas e peito claro, olhando para a frente."
  },
  "fauna/capivara": {
@@ -82,6 +138,13 @@
   "tris": 120,
   "kb": 11.0,
   "descricao": "Cardume de lambaris: cinco peixinhos prateados nadando juntos logo abaixo da superfície da água."
+ },
+ "fauna/mico_leao_dourado": {
+  "categoria": "fauna",
+  "id": "mico_leao_dourado",
+  "tris": 124,
+  "kb": 11.1,
+  "descricao": "Mico-leão-dourado sentado num galho baixo: pelo laranja-dourado, juba em volta da cara escura e a cauda comprida caindo para baixo."
  },
  "fauna/ninho_joao_de_barro": {
   "categoria": "fauna",
@@ -223,6 +286,13 @@
   "kb": 9.3,
   "descricao": "Pedras de beira de rio: três pedras facetadas de tamanhos diferentes com tufos de capim."
  },
+ "natureza/samambaia": {
+  "categoria": "natureza",
+  "id": "samambaia",
+  "tris": 148,
+  "kb": 10.9,
+  "descricao": "Samambaia no chão da mata: touceira de cinco folhas compridas dobradas no meio, subindo em arco e caindo nas pontas, verdes por cima e verde-escuras por baixo."
+ },
  "natureza/taboa": {
   "categoria": "natureza",
   "id": "taboa",
@@ -276,7 +346,7 @@
   "categoria": "poluicao",
   "id": "carcaca_carro",
   "tris": 96,
-  "kb": 7.7,
+  "kb": 7.6,
   "descricao": "Carcaça de carro abandonado: lataria enferrujada sem rodas, janelas vazias, apoiada em blocos de concreto."
  },
  "poluicao/carrinho_mercado": {
@@ -339,7 +409,7 @@
   "categoria": "poluicao",
   "id": "peixe_morto",
   "tris": 92,
-  "kb": 9.2,
+  "kb": 9.1,
   "descricao": "Peixes mortos boiando: dois peixes prateados de barriga para cima na água poluída (sem sangue)."
  },
  "poluicao/pilha_toras": {
@@ -366,15 +436,15 @@
  "poluicao/sofa_velho": {
   "categoria": "poluicao",
   "id": "sofa_velho",
-  "tris": 72,
-  "kb": 7.1,
+  "tris": 120,
+  "kb": 9.6,
   "descricao": "Sofá velho abandonado na calçada: estofado marrom desbotado, almofada torta e um rasgo mostrando a espuma amarela."
  },
  "poluicao/tambor_enferrujado": {
   "categoria": "poluicao",
   "id": "tambor_enferrujado",
   "tris": 132,
-  "kb": 9.8,
+  "kb": 9.7,
   "descricao": "Tambor enferrujado: barril de metal velho largado, vazando uma poça escura no chão."
  },
  "poluicao/toco_serrado": {
@@ -383,6 +453,20 @@
   "tris": 102,
   "kb": 7.8,
   "descricao": "Toco recém-serrado: corte claro e liso no topo, serragem amontoada em volta e lascas de madeira no chão (desmatamento)."
+ },
+ "rio/barco_rabeta": {
+  "categoria": "rio",
+  "id": "barco_rabeta",
+  "tris": 116,
+  "kb": 11.2,
+  "descricao": "Barco ribeirinho de rabeta boiando: casco azul de popa reta com a borda branca, dois bancos e o motor de rabeta com o eixo comprido saindo para trás."
+ },
+ "rio/bica_bambu": {
+  "categoria": "rio",
+  "id": "bica_bambu",
+  "tris": 134,
+  "kb": 12.6,
+  "descricao": "Bica de bambu na mina d'água: o cano de bambu sai do barranco com musgo, apoiado numa forquilha, e o fio de água cai numa poça rasa com uma pedra."
  },
  "rio/bombona_flutuante": {
   "categoria": "rio",
@@ -405,6 +489,13 @@
   "kb": 7.5,
   "descricao": "Covo de pesca: armadilha cilíndrica de tala trançada deitada na beira, com a boca de funil virada para a água (frente)."
  },
+ "rio/jangada": {
+  "categoria": "rio",
+  "id": "jangada",
+  "tris": 132,
+  "kb": 10.2,
+  "descricao": "Jangada de pescador do Nordeste boiando: cinco troncos amarrados, mastro com a vela triangular branca, retranca e o banquinho na popa."
+ },
  "rio/pescaria": {
   "categoria": "rio",
   "id": "pescaria",
@@ -416,7 +507,7 @@
   "categoria": "rio",
   "id": "rede_pesca",
   "tris": 120,
-  "kb": 9.7,
+  "kb": 9.6,
   "descricao": "Rede de pesca verde secando ao sol, pendurada e caída entre duas estacas na beira do rio, com boias laranja."
  },
  "rio/trapiche": {
@@ -468,12 +559,26 @@
   "kb": 6.8,
   "descricao": "Bueiro: tampa redonda de ferro com grelha de drenagem, rente ao chão num anel de concreto."
  },
+ "rua/cadeira_fio": {
+  "categoria": "rua",
+  "id": "cadeira_fio",
+  "tris": 140,
+  "kb": 9.9,
+  "descricao": "Cadeira de fio de área ou de calçada: assento e encosto redondos de fio de plástico azul trançado, armação de ferro fino com quatro pés e os braços curvos."
+ },
  "rua/caixa_dagua": {
   "categoria": "rua",
   "id": "caixa_dagua",
   "tris": 80,
   "kb": 6.9,
   "descricao": "Caixa d'água de polietileno: tanque azul de tampa cônica numa base baixa de concreto, de quintal ou laje."
+ },
+ "rua/carrinho_feira": {
+  "categoria": "rua",
+  "id": "carrinho_feira",
+  "tris": 144,
+  "kb": 13.1,
+  "descricao": "Carrinho de feira de puxar: sacola de lona azul numa armação de ferro com duas rodinhas e o pezinho, com um pé de alface e cheiro-verde aparecendo em cima."
  },
  "rua/carrinho_mao": {
   "categoria": "rua",
@@ -549,7 +654,7 @@
   "categoria": "rua",
   "id": "poste_concreto",
   "tris": 96,
-  "kb": 9.0,
+  "kb": 8.9,
   "descricao": "Poste de concreto de rua: pilar afinando para cima, travessa com isoladores e braço com a luminária acesa."
  },
  "rua/tanque_lavar": {
@@ -608,6 +713,13 @@
   "kb": 5.7,
   "descricao": "Fardo de feno redondo: rolo de palha deitado no pasto, com as faces das pontas mais escuras."
  },
+ "rural/fogao_lenha": {
+  "categoria": "rural",
+  "id": "fogao_lenha",
+  "tris": 132,
+  "kb": 12.3,
+  "descricao": "Fogão a lenha de quintal: corpo de tijolo com a chapa de ferro, panela numa boca, a fornalha acesa na frente, chaminé de lata e duas achas de lenha no chão."
+ },
  "rural/horta": {
   "categoria": "rural",
   "id": "horta",
@@ -622,12 +734,26 @@
   "kb": 7.3,
   "descricao": "Latões de leite de alumínio num estrado de madeira na beira da estrada, esperando a coleta."
  },
+ "rural/mata_burro": {
+  "categoria": "rural",
+  "id": "mata_burro",
+  "tris": 120,
+  "kb": 9.4,
+  "descricao": "Mata-burro na entrada do sítio: vala escura atravessada por cinco trilhos redondos entre duas vigas de concreto, com um mourão de cerca de cada lado."
+ },
  "rural/moinho_vento": {
   "categoria": "rural",
   "id": "moinho_vento",
   "tris": 136,
   "kb": 10.6,
   "descricao": "Cata-vento de bombear água: torre fina de metal com a roda de pás e o leme no alto, e a caixinha d'água no pé."
+ },
+ "rural/pilao": {
+  "categoria": "rural",
+  "id": "pilao",
+  "tris": 120,
+  "kb": 9.5,
+  "descricao": "Pilão de madeira de socar milho e café: tronco escavado em forma de ampulheta, a mão de pilão comprida encostada e um montinho de milho no chão."
  },
  "rural/pilha_lenha": {
   "categoria": "rural",
@@ -647,8 +773,22 @@
   "categoria": "rural",
   "id": "porteira",
   "tris": 84,
-  "kb": 6.3,
+  "kb": 6.2,
   "descricao": "Porteira de fazenda: portão de madeira com quatro ripas e uma diagonal, entre dois mourões grossos."
+ },
+ "tecnologia/aerogerador_pequeno": {
+  "categoria": "tecnologia",
+  "id": "aerogerador_pequeno",
+  "tris": 134,
+  "kb": 11.6,
+  "descricao": "Aerogerador pequeno de sítio: mastro fino sobre base de concreto, gerador com três pás brancas de frente para -Y, leme azul atrás e a caixa da bateria no pé."
+ },
+ "tecnologia/antena_parabolica": {
+  "categoria": "tecnologia",
+  "id": "antena_parabolica",
+  "tris": 96,
+  "kb": 8.7,
+  "descricao": "Antena parabólica de quintal: prato branco inclinado para o céu num poste curto sobre bloco de concreto, com o braço e o receptor na frente."
  },
  "tecnologia/barril_chuva": {
   "categoria": "tecnologia",
@@ -677,6 +817,13 @@
   "tris": 120,
   "kb": 11.6,
   "descricao": "Lixeiras de coleta seletiva simples: três lixeiras lado a lado (azul, vermelha e verde) numa base de concreto."
+ },
+ "tecnologia/painel_solar": {
+  "categoria": "tecnologia",
+  "id": "painel_solar",
+  "tris": 136,
+  "kb": 12.3,
+  "descricao": "Placa solar no chão: painel azul-escuro inclinado em moldura de alumínio, pés sobre duas sapatas de concreto e a caixinha do inversor com o cabo descendo."
  },
  "tecnologia/placa_educativa": {
   "categoria": "tecnologia",

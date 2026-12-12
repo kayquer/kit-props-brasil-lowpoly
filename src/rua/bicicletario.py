@@ -18,8 +18,8 @@ def construir():
     arco(0.18)
     for y in (-0.14, 0.14):
         L.cilindro(0.1, 0.02, (-0.06, y, 0.13), 'escuro', lados=6, rot=(0, 90, 0))
-    L.caixa((0.02, 0.3, 0.025), (-0.05, 0, 0.17), 'vermelho', rot=(0, 0, 0))
-    L.caixa((0.02, 0.025, 0.12), (-0.05, 0.05, 0.17), 'vermelho', rot=(-20, 0, 0))
+    L.caixa((0.016, 0.3, 0.025), (-0.05, 0, 0.17), 'vermelho', rot=(0, 0, 0))
+    L.caixa((0.016, 0.025, 0.12), (-0.05, 0.05, 0.17), 'vermelho', rot=(-20, 0, 0))
 
 
 L.principal(__file__, construir)

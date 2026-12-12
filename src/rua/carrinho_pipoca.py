@@ -8,7 +8,7 @@ import lib as L  # noqa: E402
 
 def construir():
     for x in (-0.16, 0.16):
-        L.cilindro(0.065, 0.025, (x, 0.02, 0.065), 'escuro', lados=6, rot=(0, 90, 0))
+        L.cilindro(0.065, 0.025, (x, 0.02, 0.057), 'escuro', lados=6, rot=(0, 90, 0))
     L.caixa((0.3, 0.2, 0.2), (0, 0, 0.07), 'vermelho')
     L.caixa((0.28, 0.18, 0.15), (0, 0, 0.27), 'vidro')
     L.caixa((0.31, 0.21, 0.02), (0, 0, 0.42), 'parede')

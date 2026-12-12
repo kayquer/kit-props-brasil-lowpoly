@@ -11,7 +11,7 @@ def cesto(x, cor):
     z = 0.12
     L.cilindro(0.085, 0.24, (x, 0, z), cor, lados=8, r_topo=0.095, chanfro=0.01)
     L.anel(0.1, 0.075, 0.025, (x, 0, z + 0.235), cor, lados=8)       # borda da boca
-    L.cilindro(0.075, 0.005, (x, 0, z + 0.235), 'escuro', lados=8)   # boca escura
+    L.cilindro(0.075, 0.009, (x, 0, z + 0.235), 'escuro', lados=8)   # boca escura
     L.placa(0.07, 0.07, (x, -0.09, z + 0.17), 'parede', 'frente', espessura=0.01)
 
 

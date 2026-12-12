@@ -14,7 +14,7 @@ def construir():
     L.cano((0.03, 0.05, 0.82), (0.03, 0.2, 0.92), 0.028, 'metal', lados=4)
     L.cano((0, -0.14, 0.14), (0, -0.21, 0.14), 0.015, 'metal_escuro', lados=3)
     L.caixa((0.012, 0.03, 0.26), (0.155, 0, 0.12), 'parede')
-    L.caixa((0.014, 0.032, 0.15), (0.156, 0, 0.12), 'agua')
+    L.caixa((0.014, 0.032, 0.15), (0.158, 0, 0.12), 'agua')
 
 
 L.principal(__file__, construir)

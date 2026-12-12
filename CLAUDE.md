@@ -22,6 +22,8 @@ Kit of light low poly Brazilian props (CC0), one Blender Python script per model
 ## Gotchas
 
 - A `.glb` re-imported into Blender comes back rotated 180°.
+- `lib.exportar` rewrites `asset.generator` to a neutral kit name (no tool name in the published files).
+- Faces of different colors on the same plane flicker (z-fighting): offset touching parts by 2-5 mm.
 - Never run `gerar_todos.py` in parallel (one shared `catalogo.json`).
 - Previews are JPEG. To view a render, convert with `ffmpeg -vf scale=1280:-1 -q:v 8` (the RTK hook blocks large images).
 - Create scripts with Write, not a bash heredoc (an apostrophe breaks it).
